@@ -2,7 +2,7 @@
 <title>Ollie downloads per release</title>
 <rect width="840" height="340" fill="#0d1117"/>
 <text x="52" y="28" font-size="16" font-weight="600" fill="#e6edf3">Downloads per release</text>
-<text x="52" y="48" font-size="12" fill="#8d96a0">2,929 total across 18 releases, as of 2026-11-23</text>
+<text x="52" y="48" font-size="12" fill="#8d96a0">3,160 total across 18 releases, as of 2026-11-30</text>
 <rect x="766" y="38" width="12" height="12" rx="2" fill="#199e70"/>
 <text x="783" y="48" font-size="12" fill="#e6edf3">.rpm</text>
 <rect x="708" y="38" width="12" height="12" rx="2" fill="#d95926"/>
@@ -63,15 +63,15 @@
 <rect x="446.1" y="293.9" width="26.6" height="0.3" fill="#d95926"/>
 <path d="M446.1,293.9 V293.9 Q446.1,293.4 446.7,293.4 H472.2 Q472.7,293.4 472.7,293.9 V293.9 Z" fill="#199e70"/>
 <text x="459.4" y="312" font-size="10" fill="#8d96a0" text-anchor="middle">0.2.8</text>
-<rect x="489.0" y="138.3" width="26.6" height="157.7" fill="#3987e5"/>
-<rect x="489.0" y="124.9" width="26.6" height="11.4" fill="#d95926"/>
-<path d="M489.0,122.9 V122.9 Q489.0,119.3 492.6,119.3 H512.0 Q515.6,119.3 515.6,122.9 V122.9 Z" fill="#199e70"/>
-<text x="502.3" y="113.3" font-size="11" fill="#e6edf3" text-anchor="middle">1,013</text>
+<rect x="489.0" y="132.9" width="26.6" height="163.1" fill="#3987e5"/>
+<rect x="489.0" y="119.5" width="26.6" height="11.4" fill="#d95926"/>
+<path d="M489.0,117.5 V117.5 Q489.0,113.9 492.6,113.9 H512.0 Q515.6,113.9 515.6,117.5 V117.5 Z" fill="#199e70"/>
+<text x="502.3" y="107.9" font-size="11" fill="#e6edf3" text-anchor="middle">1,044</text>
 <text x="502.3" y="312" font-size="10" fill="#8d96a0" text-anchor="middle">0.2.9</text>
-<rect x="531.9" y="265.8" width="26.6" height="30.2" fill="#3987e5"/>
-<rect x="531.9" y="261.5" width="26.6" height="2.4" fill="#d95926"/>
-<path d="M531.9,261.5 V261.5 Q531.9,260.1 533.3,260.1 H557.1 Q558.5,260.1 558.5,261.5 V261.5 Z" fill="#199e70"/>
-<text x="545.2" y="254.1" font-size="11" fill="#e6edf3" text-anchor="middle">206</text>
+<rect x="531.9" y="265.5" width="26.6" height="30.5" fill="#3987e5"/>
+<rect x="531.9" y="261.1" width="26.6" height="2.4" fill="#d95926"/>
+<path d="M531.9,261.1 V261.1 Q531.9,259.7 533.3,259.7 H557.1 Q558.5,259.7 558.5,261.1 V261.1 Z" fill="#199e70"/>
+<text x="545.2" y="253.7" font-size="11" fill="#e6edf3" text-anchor="middle">208</text>
 <text x="545.2" y="312" font-size="10" fill="#8d96a0" text-anchor="middle">0.2.10</text>
 <rect x="574.8" y="295.1" width="26.6" height="0.9" fill="#3987e5"/>
 <rect x="574.8" y="294.8" width="26.6" height="0.3" fill="#d95926"/>
@@ -89,14 +89,14 @@
 <rect x="703.5" y="294.8" width="26.6" height="0.3" fill="#d95926"/>
 <path d="M703.5,294.8 V294.8 Q703.5,294.4 703.8,294.4 H729.7 Q730.1,294.4 730.1,294.8 V294.8 Z" fill="#199e70"/>
 <text x="716.8" y="312" font-size="10" fill="#8d96a0" text-anchor="middle">0.2.14</text>
-<rect x="746.4" y="257.8" width="26.6" height="38.2" fill="#3987e5"/>
-<rect x="746.4" y="254.7" width="26.6" height="3.1" fill="#d95926"/>
-<path d="M746.4,254.7 V254.7 Q746.4,253.4 747.6,253.4 H771.7 Q773.0,253.4 773.0,254.7 V254.7 Z" fill="#199e70"/>
-<text x="759.7" y="247.4" font-size="11" fill="#e6edf3" text-anchor="middle">244</text>
+<rect x="746.4" y="256.8" width="26.6" height="39.2" fill="#3987e5"/>
+<rect x="746.4" y="253.6" width="26.6" height="3.1" fill="#d95926"/>
+<path d="M746.4,253.6 V253.6 Q746.4,252.4 747.6,252.4 H771.7 Q773.0,252.4 773.0,253.6 V253.6 Z" fill="#199e70"/>
+<text x="759.7" y="246.4" font-size="11" fill="#e6edf3" text-anchor="middle">250</text>
 <text x="759.7" y="312" font-size="10" fill="#8d96a0" text-anchor="middle">0.2.15</text>
-<rect x="789.3" y="250.0" width="26.6" height="46.0" fill="#3987e5"/>
-<rect x="789.3" y="188.7" width="26.6" height="59.2" fill="#d95926"/>
-<path d="M789.3,186.7 V178.3 Q789.3,174.3 793.3,174.3 H811.9 Q815.9,174.3 815.9,178.3 V186.7 Z" fill="#199e70"/>
-<text x="802.6" y="168.3" font-size="11" fill="#e6edf3" text-anchor="middle">698</text>
+<rect x="789.3" y="238.4" width="26.6" height="57.6" fill="#3987e5"/>
+<rect x="789.3" y="158.6" width="26.6" height="77.9" fill="#d95926"/>
+<path d="M789.3,156.6 V144.8 Q789.3,140.8 793.3,140.8 H811.9 Q815.9,140.8 815.9,144.8 V156.6 Z" fill="#199e70"/>
+<text x="802.6" y="134.8" font-size="11" fill="#e6edf3" text-anchor="middle">890</text>
 <text x="802.6" y="312" font-size="10" fill="#8d96a0" text-anchor="middle">0.2.16</text>
 </svg>
